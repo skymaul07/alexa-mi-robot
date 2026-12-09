@@ -227,7 +227,7 @@ alexa-mi-robot/
 
 ## 👤 Autor
 
-**TU_NOMBRE** · [GitHub](https://github.com/TU_USUARIO_GITHUB) · [LinkedIn](https://www.linkedin.com/in/TU_USUARIO_LINKEDIN)
+**Manuel Rosales Naveda** · [GitHub](https://github.com/skymaul07) · [LinkedIn](https://www.linkedin.com/in/manuel-enrique-rosales-naveda-66744b338)
 
 Si el proyecto te sirvió, ⭐ dejale una estrella al repositorio.
 
