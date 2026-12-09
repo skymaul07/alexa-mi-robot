@@ -1,0 +1,220 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "mi robot",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "SalirIntent",
+          "slots": [],
+          "samples": [
+            "chau robot",
+            "chao robot",
+            "adiós robot",
+            "salir del robot",
+            "cerrar el robot",
+            "apagar el robot",
+            "chau mi robot",
+            "quiero volver",
+            "volver",
+            "terminamos",
+            "eso es todo"
+          ]
+        },
+        {
+          "name": "PreguntaIntent",
+          "slots": [
+            {
+              "name": "pregunta",
+              "type": "TextoLibre"
+            }
+          ],
+          "samples": [
+            "{pregunta}"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "name": "TextoLibre",
+          "values": [
+            {
+              "name": {
+                "value": "hola"
+              }
+            },
+            {
+              "name": {
+                "value": "qué hora es en japón"
+              }
+            },
+            {
+              "name": {
+                "value": "contame un chiste"
+              }
+            },
+            {
+              "name": {
+                "value": "cuál es la capital de australia"
+              }
+            },
+            {
+              "name": {
+                "value": "explicame cómo funciona un motor eléctrico"
+              }
+            },
+            {
+              "name": {
+                "value": "dame una receta fácil con pollo y arroz para la cena"
+              }
+            },
+            {
+              "name": {
+                "value": "quién ganó el mundial de mil novecientos ochenta y seis"
+              }
+            },
+            {
+              "name": {
+                "value": "traducí buenos días al inglés"
+              }
+            },
+            {
+              "name": {
+                "value": "cuántos kilómetros hay entre buenos aires y córdoba"
+              }
+            },
+            {
+              "name": {
+                "value": "recomendame una película de ciencia ficción"
+              }
+            },
+            {
+              "name": {
+                "value": "por qué el cielo es azul"
+              }
+            },
+            {
+              "name": {
+                "value": "y eso cuánto tarda"
+              }
+            },
+            {
+              "name": {
+                "value": "decime más"
+              }
+            },
+            {
+              "name": {
+                "value": "resumime la historia del tango en pocas palabras"
+              }
+            },
+            {
+              "name": {
+                "value": "qué diferencia hay entre un virus y una bacteria"
+              }
+            },
+            {
+              "name": {
+                "value": "ayudame a escribir un mensaje de cumpleaños para mi hermana"
+              }
+            },
+            {
+              "name": {
+                "value": "cómo se calcula el veinte por ciento de tres mil"
+              }
+            },
+            {
+              "name": {
+                "value": "qué puedo plantar en el balcón en diciembre"
+              }
+            },
+            {
+              "name": {
+                "value": "inventá un cuento corto para dormir"
+              }
+            },
+            {
+              "name": {
+                "value": "otra"
+              }
+            },
+            {
+              "name": {
+                "value": "noticias del bitcoin hoy"
+              }
+            },
+            {
+              "name": {
+                "value": "precio del dólar"
+              }
+            },
+            {
+              "name": {
+                "value": "noticias de hoy"
+              }
+            },
+            {
+              "name": {
+                "value": "clima de mañana"
+              }
+            },
+            {
+              "name": {
+                "value": "qué pasó hoy"
+              }
+            },
+            {
+              "name": {
+                "value": "cuánto vale bitcoin"
+              }
+            },
+            {
+              "name": {
+                "value": "resumen del mercado"
+              }
+            },
+            {
+              "name": {
+                "value": "quién es messi"
+              }
+            },
+            {
+              "name": {
+                "value": "qué es la inflación"
+              }
+            },
+            {
+              "name": {
+                "value": "dame un consejo"
+              }
+            }
+          ]
+        }
+      ],
+      "modelConfiguration": {
+        "fallbackIntentSensitivity": {
+          "level": "LOW"
+        }
+      }
+    }
+  }
+}
